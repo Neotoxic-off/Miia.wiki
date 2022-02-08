@@ -1,6 +1,6 @@
 
 # Hierarchy
-
+```
 📁 Miia
 ├ 📁 assets
 │ └ 📄 no_splash.png
@@ -8,3 +8,4 @@
 │ └ 📄 configuration.json
 ├ 📄 Miia.exe
 └ 📄 Miia.conf
+```
